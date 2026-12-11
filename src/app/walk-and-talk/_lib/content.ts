@@ -34,7 +34,7 @@ export const MORNING: { time: string; label: string; note: string; icon: 'sun' |
   {
     time: '6:30 am', label: 'You walk, side by side.', icon: 'feet',
     note: 'Forty-five minutes along the water, with a small card of three things to do together.',
-    photo: { src: '/walk-and-talk/walk-two-silhouettes.jpg', width: 1400, height: 935, alt: 'Two people walking along the water at sunrise, seen as silhouettes.', source: 'wordpress.org/photos (Nilo Velez)' },
+    photo: { src: '/walk-and-talk/real-walk-pair.jpg', width: 1400, height: 935, alt: 'Two people walking along the water at sunrise, seen as silhouettes.', source: 'wordpress.org/photos (Nilo Velez)' },
   },
   {
     time: '7:15 am', label: 'Coffee, as long as you like.', icon: 'cup',
@@ -63,12 +63,12 @@ export const THOUGHTS: { text: string; promise: string }[] = [
 
 export const WALL: (Photo & { tilt: number })[] = [
   { src: '/walk-and-talk/wall-walk-aerial.jpg', width: 1024, height: 773, tilt: -2.5, caption: 'Walking where the water reaches.', alt: 'Two people walking along the edge of the waves, seen from above.', source: 'rawpixel.com (CC0)' },
-  { src: '/walk-and-talk/wall-two-walking.jpg', width: 1400, height: 933, tilt: 1.8, caption: 'Side by side, no hurry.', alt: 'Two people walking barefoot along a sandy beach.', source: 'wordpress.org/photos (Nilo Velez)' },
+  { src: '/walk-and-talk/real-wall-two-walking.jpg', width: 1400, height: 933, tilt: 1.8, caption: 'Side by side, no hurry.', alt: 'Two people walking barefoot along a sandy beach.', source: 'wordpress.org/photos (Nilo Velez)' },
   { src: '/walk-and-talk/wall-pair-sunset.jpg', width: 1024, height: 683, tilt: -1.2, caption: 'Two figures, first light.', alt: 'Two people walking on a beach as the sky turns gold.', source: 'rawpixel.com (CC0)' },
   { src: '/walk-and-talk/wall-steel-coffee.jpg', width: 1100, height: 1467, tilt: 2.4, caption: 'Coffee, after.', alt: 'Filter coffee in a steel tumbler and davara.', source: 'wordpress.org/photos (Vishnu Chandra)' },
   { src: '/walk-and-talk/wall-footprints.jpg', width: 960, height: 566, tilt: 1.5, caption: 'The way you came.', alt: 'Footprints leading across smooth sand.', source: 'stocksnap.io (Bernard Spragg)' },
   { src: '/walk-and-talk/wall-besant-nagar.jpg', width: 1600, height: 720, tilt: -2, caption: 'Besant Nagar, later in the morning.', alt: 'Besant Nagar beach in Chennai, people on the sand under a blue sky.', source: 'commons.wikimedia.org/wiki/File:Besant_nagar_beach.jpg' },
-  { src: '/walk-and-talk/wall-lone-walker.jpg', width: 960, height: 640, tilt: 2.2, caption: 'Someone already out walking.', alt: 'A person walking along the shore under a cloudy sunrise.', source: 'stocksnap.io (Sergei Akulich)' },
+  { src: '/walk-and-talk/real-wall-walker.jpg', width: 960, height: 640, tilt: 2.2, caption: 'Someone already out walking.', alt: 'A person walking along the shore under a cloudy sunrise.', source: 'stocksnap.io (Sergei Akulich)' },
   { src: '/walk-and-talk/wall-shoreline.jpg', width: 1400, height: 1050, tilt: -1.6, caption: 'Low tide.', alt: 'Calm, shallow waves washing over a sandy shore.', source: 'wordpress.org/photos (Bigul Malayi)' },
 ]
 

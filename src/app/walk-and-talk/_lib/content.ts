@@ -14,9 +14,8 @@ export interface Photo {
   source?: string
 }
 
-/** WhatsApp chat for people who'd rather message than fill a form (the Nest number, as on the site footer) */
-export const WHATSAPP_NUMBER = '917550096933'
-export const WHATSAPP_TEXT = "Hi, I'd like to join a Walk and Talk morning."
+/** Google Form for spot requests. */
+export const REQUEST_FORM_URL = 'https://forms.gle/z6ThCwrr2cJ7CFjJ7'
 
 export const HERO = {
   wide: { src: '/walk-and-talk/hero-akkarai-sunrise-wide.jpg', width: 2400, height: 1600 },
@@ -64,7 +63,7 @@ export const THOUGHTS: { text: string; promise: string }[] = [
 export const WALL: (Photo & { tilt: number })[] = [
   { src: '/walk-and-talk/wall-walk-aerial.jpg', width: 1024, height: 773, tilt: -2.5, caption: 'Walking where the water reaches.', alt: 'Two people walking along the edge of the waves, seen from above.', source: 'rawpixel.com (CC0)' },
   { src: '/walk-and-talk/real-wall-two-walking.jpg', width: 1400, height: 933, tilt: 1.8, caption: 'Side by side, no hurry.', alt: 'Two people walking barefoot along a sandy beach.', source: 'wordpress.org/photos (Nilo Velez)' },
-  { src: '/walk-and-talk/wall-pair-sunset.jpg', width: 1024, height: 683, tilt: -1.2, caption: 'Two figures, first light.', alt: 'Two people walking on a beach as the sky turns gold.', source: 'rawpixel.com (CC0)' },
+  { src: '/walk-and-talk/real-group.jpg', width: 1280, height: 960, tilt: -1.2, caption: 'Our group, after the walk.', alt: 'A group of nine people standing together in front of a shop after a Walk and Talk morning.', source: 'The Nest Social (own photo)' },
   { src: '/walk-and-talk/wall-steel-coffee.jpg', width: 1100, height: 1467, tilt: 2.4, caption: 'Coffee, after.', alt: 'Filter coffee in a steel tumbler and davara.', source: 'wordpress.org/photos (Vishnu Chandra)' },
   { src: '/walk-and-talk/wall-footprints.jpg', width: 960, height: 566, tilt: 1.5, caption: 'The way you came.', alt: 'Footprints leading across smooth sand.', source: 'stocksnap.io (Bernard Spragg)' },
   { src: '/walk-and-talk/wall-besant-nagar.jpg', width: 1600, height: 720, tilt: -2, caption: 'Besant Nagar, later in the morning.', alt: 'Besant Nagar beach in Chennai, people on the sand under a blue sky.', source: 'commons.wikimedia.org/wiki/File:Besant_nagar_beach.jpg' },
@@ -83,7 +82,7 @@ export const COMPARE = {
 }
 
 export const STEPS: { title: string; text: string }[] = [
-  { title: 'Tell us a little.', text: 'Two minutes on the form below, or a hello on WhatsApp.' },
+  { title: 'Tell us a little.', text: 'Two minutes on a short form.' },
   { title: 'A short call.', text: 'Ten quiet minutes, so we can pair you well. Not an interview.' },
   { title: 'Your morning.', text: 'A message by Thursday with your day and the exact meeting spot.' },
 ]
@@ -92,9 +91,8 @@ export const FAQS: { q: string; a: string }[] = [
   { q: 'Who are these walks for?', a: 'Adults in Chennai, mostly between twenty-five and forty-five, who are tired of networking events and dating apps. No specific profession or background needed.' },
   { q: 'Where in Chennai do the walks happen?', a: 'Along quieter stretches of the Chennai coast, usually Besant Nagar. You’re told the exact meeting spot by the Thursday before your walk.' },
   { q: 'What time does it start, and how long is it?', a: 'You meet at 6:15 am on Saturday or Sunday. The walk is about forty-five minutes, then coffee for as long as you like.' },
-  { q: 'Is it really free?', a: 'Yes, Walk and Talk is free. We keep it small so every pair is chosen with care.' },
   { q: 'What if I don’t click with my pair?', a: 'Use the card we hand you, walk at your pace, and leave after coffee without explaining. Pairs are made by hand, so this rarely happens.' },
   { q: 'Is Walk and Talk a dating thing?', a: 'No. We pair people for a human morning, not a romance. Pairs are not matched by gender preference.' },
-  { q: 'How are the pairings made?', a: 'By hand, by Sanjay or Dhinesh at The Nest Social, based on what you told us in our short call. Never by an algorithm.' },
+  { q: 'How are the pairings made?', a: 'By hand, by our team at The Nest Social, based on what you told us in our short call. Never by an algorithm.' },
   { q: 'Can I come more than once?', a: 'Yes, though we space it out. Most people come once every four to six weeks.' },
 ]

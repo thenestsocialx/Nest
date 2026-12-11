@@ -6,11 +6,10 @@ import LandingHelpline from '@/components/layout/LandingHelpline'
 import LandingFooter from '@/components/layout/LandingFooter'
 import { SITE_URL } from '@/lib/site'
 import styles from './walk.module.css'
-import { COMPARE, FAQS, HERO, INTERLUDE, MORNING, NUMBERS, STEPS, THOUGHTS, WALL, WHATSAPP_NUMBER, WHATSAPP_TEXT } from './_lib/content'
+import { COMPARE, FAQS, HERO, INTERLUDE, MORNING, NUMBERS, STEPS, THOUGHTS, WALL, REQUEST_FORM_URL } from './_lib/content'
 import { MEET_MINUTES, MEET_TIME, upcomingMornings } from './_lib/schedule'
 import Footprints from './_components/Footprints'
 import PhotoWall from './_components/PhotoWall'
-import RequestForm from './_components/RequestForm'
 
 // Buttons and labels use heavier weights than the site-wide fonts load
 const sans = DM_Sans({ subsets: ['latin'], weight: ['400', '500', '600'], style: ['normal', 'italic'], variable: '--wt-sans', display: 'swap' })
@@ -21,8 +20,7 @@ export const revalidate = 3600
 
 const PAGE_URL = `${SITE_URL}/walk-and-talk`
 const TITLE = 'Walk and Talk — Beach Walks in Chennai | The Nest Social'
-const DESCRIPTION = 'Every Saturday and Sunday at 6:15 am on Besant Nagar beach, ten people walk in pairs chosen by hand. Forty-five minutes, then coffee. Free and invite-only.'
-const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_TEXT)}`
+const DESCRIPTION = 'Every Saturday and Sunday at 6:15 am on Besant Nagar beach, ten people walk in pairs chosen by hand. Forty-five minutes, then coffee. Invite-only.'
 const UPDATED = '11 December 2026'
 
 export const metadata: Metadata = {
@@ -65,9 +63,7 @@ function jsonLd(mornings: ReturnType<typeof upcomingMornings>) {
         location: place,
         image: [`${SITE_URL}${HERO.wide.src}`],
         organizer: { '@id': `${SITE_URL}/#org` },
-        isAccessibleForFree: true,
         maximumAttendeeCapacity: 10,
-        offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR', availability: 'https://schema.org/LimitedAvailability', url: `${PAGE_URL}#request` },
       })),
       { '@type': 'FAQPage', mainEntity: FAQS.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
     ],
@@ -144,8 +140,7 @@ export default function WalkAndTalkPage() {
               <h1 className={styles.heroTitle}>Chennai’s <em className={styles.honey}>first</em> paired walk community. <span className={styles.underline}>Invite-only.</span></h1>
               <p className={styles.heroSub}>Ten strangers. Five pairs. One Chennai beach. Every Saturday and Sunday morning. We pair you by hand with someone chosen to understand you.</p>
               <div className={styles.heroCtas}>
-                <a href="#request" className={`${styles.btn} ${styles.btnCream}`}>Request a spot →</a>
-                <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className={styles.textLink}>or say hi on WhatsApp</a>
+                <a href={REQUEST_FORM_URL} target="_blank" rel="noopener noreferrer" className={`${styles.btn} ${styles.btnCream}`}>Request a spot →</a>
               </div>
               <p className={styles.heroMicro}>Nobody signs up. We invite.</p>
             </div>
@@ -172,20 +167,19 @@ export default function WalkAndTalkPage() {
             <Footprints />
             <div className={styles.facts}>
               <div className={styles.chips}>
-                <span className={styles.chip}>Free</span>
                 <span className={styles.chip}>10 people, 5 pairs</span>
                 <span className={styles.chip}>Saturday &amp; Sunday</span>
                 <span className={styles.chip}>Besant Nagar, Chennai</span>
               </div>
               <div className={styles.factCard}>
                 <p>
-                  Walk and Talk is a free weekend morning walk run by The Nest Social in Chennai. Every Saturday and Sunday at
+                  Walk and Talk is a weekend morning walk run by The Nest Social in Chennai. Every Saturday and Sunday at
                   6:15 am, ten people meet on Besant Nagar beach and are paired by hand into five pairs for a forty-five minute
                   walk along the water, followed by coffee. Each pair gets a small card with three things to do together.
                   Places are invite-only: you request a spot, we have a short call, then we pair you.
                 </p>
               </div>
-              <p className={styles.meta}>Updated {UPDATED} · By Sanjay Karthick, founder of The Nest Social</p>
+              <p className={styles.meta}>Updated {UPDATED} · By the team at The Nest Social</p>
             </div>
           </div>
         </section>
@@ -326,14 +320,18 @@ export default function WalkAndTalkPage() {
             <div>
               <p className={styles.eyebrow}>Request a spot</p>
               <h2 id="request-title" className={styles.h2}>No rush. Really.</h2>
-              <p className={styles.lead}>Leave a few details. We’ll write back when a morning opens that fits you.</p>
+              <p className={styles.lead}>Fill a short form. We’ll write back when a morning opens that fits you.</p>
               <ul className={styles.promises}>
-                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6" /></svg>Free. Nothing to buy, now or later.</li>
-                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6" /></svg>Only Sanjay and Dhinesh read what you send. It’s never shared.</li>
+                <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6" /></svg>Only our team reads what you send. It’s never shared.</li>
                 <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6" /></svg>We write back within three days, sometimes sooner.</li>
               </ul>
             </div>
-            <RequestForm />
+            <div className={styles.formCard}>
+              <p className={styles.ctaTitle}>Two minutes, no commitment.</p>
+              <p className={styles.ctaText}>It opens a short form. Tell us a little about you and which morning suits.</p>
+              <a href={REQUEST_FORM_URL} target="_blank" rel="noopener noreferrer" className={`${styles.btn} ${styles.btnTerra}`}>Request a spot →</a>
+              <p className={`${styles.micro} ${styles.formFoot}`}>We write back within three days, sometimes sooner.</p>
+            </div>
           </div>
         </section>
 

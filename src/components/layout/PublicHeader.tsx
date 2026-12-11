@@ -67,7 +67,7 @@ export default function PublicHeader({ isAuthenticated: isAuthenticatedProp = fa
         <nav className={styles.navLinks} aria-label="Main navigation">
           <Link href="/nila" className={linkClass('/nila')}>nila</Link>
           <Link href="/allies" className={linkClass('/allies')}>allies</Link>
-          <Link href="/walk-and-talk" className={linkClass('/walk-and-talk')}>walks</Link>
+          <Link href="/walk-and-talk" className={linkClass('/walk-and-talk')}>community</Link>
           <Link href="/business" className={linkClass('/business')}>for business</Link>
           {BLOG_ENABLED && <Link href="/blog" className={linkClass('/blog')}>blog</Link>}
           {isAuthenticated
@@ -95,7 +95,7 @@ export default function PublicHeader({ isAuthenticated: isAuthenticatedProp = fa
       >
         <Link href="/nila" className={linkClass('/nila')} onClick={close}>nila</Link>
         <Link href="/allies" className={linkClass('/allies')} onClick={close}>allies</Link>
-        <Link href="/walk-and-talk" className={linkClass('/walk-and-talk')} onClick={close}>walks</Link>
+        <Link href="/walk-and-talk" className={linkClass('/walk-and-talk')} onClick={close}>community</Link>
         <Link href="/business" className={linkClass('/business')} onClick={close}>for business</Link>
         {BLOG_ENABLED && <Link href="/blog" className={linkClass('/blog')} onClick={close}>blog</Link>}
         {isAuthenticated

@@ -141,13 +141,13 @@ export default function WalkAndTalkPage() {
           <div className={`${styles.container} ${styles.heroInner}`}>
             <div>
               <p className={styles.heroWhen}><span>Every Saturday &amp; Sunday</span><span>{MEET_TIME}</span><span>Besant Nagar, Chennai</span></p>
-              <h1 className={styles.heroTitle}>The quietest hour of your weekend, beside someone <span className={styles.honey}>chosen.</span></h1>
-              <p className={styles.heroSub}>Two strangers, paired by hand. Forty-five minutes along the water, then coffee. Free, and gently invite-only.</p>
+              <h1 className={styles.heroTitle}>Chennai’s <em className={styles.honey}>first</em> paired walk community. <span className={styles.underline}>Invite-only.</span></h1>
+              <p className={styles.heroSub}>Ten strangers. Five pairs. One Chennai beach. Every Saturday and Sunday morning. We pair you by hand with someone chosen to understand you.</p>
               <div className={styles.heroCtas}>
                 <a href="#request" className={`${styles.btn} ${styles.btnCream}`}>Request a spot →</a>
                 <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className={styles.textLink}>or say hi on WhatsApp</a>
               </div>
-              <p className={styles.heroMicro}>Ten people a morning. We write back within three days.</p>
+              <p className={styles.heroMicro}>Nobody signs up. We invite.</p>
             </div>
             {next.length > 0 && (
               <aside className={styles.nextCard} aria-label="The next walks">
